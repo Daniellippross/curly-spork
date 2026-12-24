@@ -1,6 +1,6 @@
-// Package catalog holds the built-in ingredients and recipes. To add to them,
-// edit ingredients.json and recipes.json; the database picks up the changes the
-// next time the app starts.
+// Package catalog holds the ingredients the app knows, and recipes that every
+// account can see. To add to them, edit ingredients.json and recipes.json; the
+// database picks up the changes the next time the app starts.
 package catalog
 
 import (
@@ -8,6 +8,7 @@ import (
 	_ "embed"
 	"encoding/json"
 	"fmt"
+	"slices"
 
 	"github.com/daniellippross/curly-spork/internal/kitchen"
 )
@@ -37,24 +38,11 @@ type Ingredient struct {
 	Aliases []string `json:"aliases"`
 }
 
-// Recipe is a recipe as written in recipes.json.
+// Recipe is a recipe that everyone can see. It is written the same way as the
+// ones people add themselves, plus an ID that must never change.
 type Recipe struct {
-	ID          string             `json:"id"`
-	Title       string             `json:"title"`
-	Description string             `json:"description"`
-	Minutes     int                `json:"minutes"`
-	Servings    int                `json:"servings"`
-	Ingredients []RecipeIngredient `json:"ingredients"`
-	Steps       []string           `json:"steps"`
-}
-
-// RecipeIngredient refers to an Ingredient by its canonical name.
-type RecipeIngredient struct {
-	Name     string  `json:"name"`
-	Quantity float64 `json:"quantity"`
-	Unit     string  `json:"unit"`
-	Note     string  `json:"note"`
-	Optional bool    `json:"optional"`
+	ID string `json:"id"`
+	kitchen.Draft
 }
 
 // Load returns the built-in catalog.
@@ -78,61 +66,42 @@ func decode(data []byte, v any) error {
 // Validate reports the first mistake that would make matching unreliable: a
 // name with two meanings, or a recipe that uses an unknown ingredient.
 func (c Catalog) Validate() error {
-	names := map[string]bool{}
 	owner := map[string]string{} // key -> canonical name
-	claim := func(name, canonical string) error {
-		key := kitchen.Key(name)
-		if key == "" {
-			return fmt.Errorf("ingredient %q has an empty name or alias", canonical)
-		}
-		if other, taken := owner[key]; taken {
-			return fmt.Errorf("%q means both %q and %q", name, other, canonical)
-		}
-		owner[key] = canonical
-		return nil
-	}
 	for _, g := range c.Groups {
 		if g.Category == "" {
 			return fmt.Errorf("an ingredient group has no category")
 		}
 		for _, in := range g.Ingredients {
-			names[in.Name] = true
 			for _, name := range append([]string{in.Name}, in.Aliases...) {
-				if err := claim(name, in.Name); err != nil {
-					return err
+				key := kitchen.Key(name)
+				if key == "" {
+					return fmt.Errorf("ingredient %q has an empty name or alias", in.Name)
 				}
+				if other, taken := owner[key]; taken {
+					return fmt.Errorf("%q means both %q and %q", name, other, in.Name)
+				}
+				owner[key] = in.Name
 			}
 		}
 	}
 
 	ids := map[string]bool{}
 	for _, r := range c.Recipes {
-		if r.ID == "" || r.Title == "" || r.Minutes <= 0 || r.Servings <= 0 || len(r.Steps) == 0 {
-			return fmt.Errorf("recipe %q needs an id, title, minutes, servings and steps", r.ID)
+		if r.ID == "" {
+			return fmt.Errorf("recipe %q has no id", r.Title)
 		}
 		if ids[r.ID] {
 			return fmt.Errorf("two recipes have the id %q", r.ID)
 		}
 		ids[r.ID] = true
-		seen := map[string]bool{}
-		required := 0
-		for _, in := range r.Ingredients {
-			if !names[in.Name] {
-				return fmt.Errorf("recipe %q uses %q, which is not a name in ingredients.json", r.ID, in.Name)
-			}
-			if seen[in.Name] {
-				return fmt.Errorf("recipe %q lists %q twice", r.ID, in.Name)
-			}
-			seen[in.Name] = true
-			if in.Quantity < 0 {
-				return fmt.Errorf("recipe %q has a negative amount of %q", r.ID, in.Name)
-			}
-			if !in.Optional {
-				required++
-			}
+		_, lines, err := r.Clean()
+		if err != nil {
+			return fmt.Errorf("recipe %q: %w", r.ID, err)
 		}
-		if required == 0 {
-			return fmt.Errorf("recipe %q has no required ingredients", r.ID)
+		for _, line := range lines {
+			if !slices.ContainsFunc(kitchen.LookupKeys(line.Name), func(key string) bool { return owner[key] != "" }) {
+				return fmt.Errorf("recipe %q uses %q, which is not in ingredients.json", r.ID, line.Name)
+			}
 		}
 	}
 	return nil

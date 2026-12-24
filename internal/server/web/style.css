@@ -42,7 +42,7 @@ h2 { font-size: 1.5rem; letter-spacing: -0.02em; line-height: 1.2; outline: none
 h3 { font-size: 0.95rem; }
 ul { list-style: none; }
 
-button, input { font: inherit; color: inherit; }
+button, input, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
 :focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
 
@@ -66,11 +66,16 @@ button { cursor: pointer; }
   color: inherit; font-weight: inherit;
 }
 .link:hover { text-decoration: underline; }
+.strong { color: var(--green); font-weight: 600; }
+.danger { color: var(--red); border-color: var(--red); }
+.error { color: var(--red); font-weight: 600; }
+.error:empty { display: none; }
 
-input:not([type=radio], [type=checkbox]) {
-  width: 100%; min-width: 0; min-height: 44px; padding: 0 12px;
+input:not([type=radio], [type=checkbox]), textarea {
+  display: block; width: 100%; min-width: 0; min-height: 44px; padding: 0 12px;
   background: var(--card); border: 1px solid var(--line); border-radius: 10px;
 }
+textarea { padding: 10px 12px; resize: vertical; }
 ::placeholder { color: var(--muted); opacity: 1; }
 input[type=checkbox] { width: 22px; height: 22px; margin: 0; flex: none; accent-color: var(--green); }
 
@@ -80,10 +85,13 @@ input[type=checkbox] { width: 22px; height: 22px; margin: 0; flex: none; accent-
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
   max-width: 1240px; margin: auto; padding: 16px 20px;
 }
-.brand { display: flex; align-items: center; gap: 10px; }
+.brand { display: flex; flex: none; align-items: center; gap: 10px; }
 .brand img { display: block; }
 
-nav { display: flex; gap: 4px; }
+nav { display: flex; gap: 4px; margin-left: auto; }
+.account { display: flex; align-items: center; gap: 12px; min-width: 0; }
+#who { overflow: hidden; max-width: 220px; text-overflow: ellipsis; white-space: nowrap; }
+#log-out { min-height: 44px; color: var(--green); font-weight: 600; white-space: nowrap; }
 nav a {
   display: flex; align-items: center; justify-content: center; gap: 6px;
   min-height: 44px; padding: 0 14px; border-radius: 10px;
@@ -96,7 +104,9 @@ nav a[aria-current] { color: var(--green); background: var(--green-soft); }
 }
 
 main { max-width: 1240px; margin: auto; padding: 8px 20px 96px; }
-main > section { display: none; }
+main > section, #welcome { display: none; }
+body[data-view=welcome] :is(main, nav, .account), body:not([data-view]) :is(main, nav, .account) { display: none; }
+body[data-view=welcome] #welcome { display: block; }
 body[data-view=pantry] #pantry,
 body[data-view=recipes] #recipes,
 body[data-view=shopping] #shopping { display: block; }
@@ -119,10 +129,24 @@ body[data-view=shopping] #shopping { display: block; }
   .pantry-link { display: none; }
 }
 
+/* Forms */
+
+#welcome { max-width: 420px; margin: 6vh auto 0; padding: 0 20px 48px; }
+#welcome h2 { font-size: 1.9rem; margin-bottom: 8px; }
+form > label:not(.check), .body label { display: block; margin: 16px 0 6px; font-weight: 600; }
+.body label > .muted { font-weight: 400; }
+#password-help { margin-top: 6px; }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 8px; }
+#login-form > .primary { width: 100%; margin: 12px 0 20px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+#recipe-form .body p { margin: -4px 0 8px; }
+#recipe-form .actions { align-items: center; }
+#recipe-form .error { flex: 1; margin: 0; font-size: 0.9rem; }
+
 /* Pantry */
 
 #add-form { margin: 14px 0 24px; }
-#add-form > label { display: block; margin-bottom: 6px; font-weight: 600; }
+#add-form > label { margin-top: 0; }
 .field { display: flex; gap: 8px; }
 
 .group { margin-top: 20px; }
@@ -149,6 +173,7 @@ button.chip { padding: 0 14px; border-style: dashed; border-color: var(--green);
 
 .heading { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
 .search { flex: 1 1 220px; }
+#new-recipe { order: 1; }
 .switch { display: flex; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
 .switch input { position: absolute; opacity: 0; }
 .switch span {
@@ -193,6 +218,7 @@ dialog {
 }
 dialog::backdrop { background: rgb(8 16 12 / 0.55); }
 dialog .body { padding: 24px; }
+dialog .body .row { margin: 0; font-weight: inherit; display: flex; }
 dialog .body > p { margin-top: 8px; }
 dialog h3 { margin: 24px 0 8px; font-size: 1.05rem; }
 dialog .rows { margin-top: 10px; }
@@ -203,7 +229,9 @@ dialog .actions {
   position: sticky; bottom: 0; display: flex; justify-content: flex-end; gap: 8px;
   padding: 12px 24px; background: var(--bg); border-top: 1px solid var(--line);
 }
+dialog .gap { flex: 1; }
 @media (max-width: 600px) {
+  dialog .actions .secondary, dialog .actions .primary { padding: 0 12px; }
   dialog { max-width: 100%; max-height: 94dvh; margin: auto 0 0; border-radius: 16px 16px 0 0; }
   dialog .body { padding: 20px 16px; }
   dialog .actions { padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); }

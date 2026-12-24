@@ -1,7 +1,9 @@
 package kitchen
 
 import (
+	"errors"
 	"reflect"
+	"strings"
 	"testing"
 )
 
@@ -38,11 +40,11 @@ func recipe(title string, ingredients ...RecipeIngredient) Recipe {
 }
 
 func have(id int64, name string) RecipeIngredient {
-	return RecipeIngredient{IngredientID: id, Name: name, Category: "c", InPantry: true}
+	return RecipeIngredient{IngredientID: id, Name: name, Ingredient: name, Category: "c", InPantry: true}
 }
 
 func need(id int64, name string, quantity float64, unit string) RecipeIngredient {
-	return RecipeIngredient{IngredientID: id, Name: name, Category: "c", Quantity: quantity, Unit: unit}
+	return RecipeIngredient{IngredientID: id, Name: name, Ingredient: name, Category: "c", Quantity: quantity, Unit: unit}
 }
 
 func optional(in RecipeIngredient) RecipeIngredient {
@@ -99,5 +101,69 @@ func TestShoppingListCombinesRecipes(t *testing.T) {
 	}
 	if !reflect.DeepEqual(got, want) {
 		t.Errorf("ShoppingList =\n%+v\nwant\n%+v", got, want)
+	}
+}
+
+func called(name string, in RecipeIngredient) RecipeIngredient {
+	in.Name = name
+	return in
+}
+
+func TestShoppingListUsesTheRecipesOwnWords(t *testing.T) {
+	spaghetti := called("spaghetti", need(1, "pasta", 200, "g"))
+	penne := called("penne", need(1, "pasta", 100, "g"))
+	for name, tc := range map[string]struct {
+		recipes []Recipe
+		want    string
+	}{
+		"same name":       {[]Recipe{recipe("A", spaghetti), recipe("B", spaghetti)}, "spaghetti"},
+		"different names": {[]Recipe{recipe("A", spaghetti), recipe("B", penne)}, "pasta"},
+	} {
+		if got := ShoppingList(tc.recipes); len(got) != 1 || got[0].Name != tc.want {
+			t.Errorf("%s: %+v, want one item called %s", name, got, tc.want)
+		}
+	}
+}
+
+func TestIngredientListedTwiceCountsOnce(t *testing.T) {
+	r := recipe("Pastry", need(1, "butter", 100, "g"), need(1, "butter", 20, "g"), optional(need(2, "jam", 0, "")))
+	if s := r.Summary(); len(s.Missing) != 1 {
+		t.Errorf("missing = %q, want butter once", s.Missing)
+	}
+	got := ShoppingList([]Recipe{r})
+	if len(got) != 1 || got[0].Amounts[0].Quantity != 120 || len(got[0].Recipes) != 1 {
+		t.Errorf("shopping list = %+v, want 120 g of butter for one recipe", got)
+	}
+}
+
+func TestDraftClean(t *testing.T) {
+	d, lines, err := Draft{
+		Title:       "  My   Soup ",
+		Ingredients: []string{"", "- 2 leeks", "  salt "},
+		Steps:       []string{"1. Chop.", "", "Step 2: Boil.", "3 minutes later, serve."},
+	}.Clean()
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := Draft{
+		Title: "My Soup", Ingredients: []string{"2 leeks", "salt"},
+		Steps: []string{"Chop.", "Boil.", "3 minutes later, serve."},
+	}
+	if !reflect.DeepEqual(d, want) || len(lines) != 2 || lines[0].Quantity != 2 {
+		t.Errorf("Clean = %+v, %+v, want %+v", d, lines, want)
+	}
+
+	for want, bad := range map[string]Draft{
+		"title":        {Ingredients: []string{"egg"}},
+		"not optional": {Title: "x", Ingredients: []string{"egg (optional)"}},
+		"at least one": {Title: "x"},
+		"heading":      {Title: "x", Ingredients: []string{"egg", "Sauce:"}},
+		"time":         {Title: "x", Ingredients: []string{"egg"}, Minutes: -1},
+		"servings":     {Title: "x", Ingredients: []string{"egg"}, Servings: -1},
+	} {
+		var input InputError
+		if _, _, err := bad.Clean(); !errors.As(err, &input) || !strings.Contains(err.Error(), want) {
+			t.Errorf("Clean(%+v) = %v, want an InputError about %q", bad, err, want)
+		}
 	}
 }
