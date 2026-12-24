@@ -1,0 +1,1213 @@
+[
+  {
+    "id": "spaghetti-aglio-e-olio",
+    "title": "Spaghetti Aglio e Olio",
+    "description": "Garlic, olive oil and chili flakes. The classic nearly-empty-pantry dinner.",
+    "minutes": 20,
+    "servings": 2,
+    "ingredients": [
+      {"name": "pasta", "quantity": 200, "unit": "g", "note": "spaghetti"},
+      {"name": "garlic", "quantity": 5, "unit": "clove", "note": "thinly sliced"},
+      {"name": "olive oil", "quantity": 5, "unit": "tbsp"},
+      {"name": "chili flakes", "quantity": 0.5, "unit": "tsp"},
+      {"name": "salt"},
+      {"name": "parsley", "quantity": 1, "unit": "handful", "note": "chopped", "optional": true},
+      {"name": "parmesan", "note": "grated, to serve", "optional": true}
+    ],
+    "steps": [
+      "Cook the pasta in well-salted boiling water until just al dente. Save a mug of the cooking water before draining.",
+      "Meanwhile, warm the oil and garlic in a wide pan over low heat until the garlic is pale gold, about 5 minutes. Stir in the chili flakes.",
+      "Add the pasta and a good splash of the cooking water. Toss over medium heat until glossy.",
+      "Finish with parsley and parmesan if you have them."
+    ]
+  },
+  {
+    "id": "tomato-basil-pasta",
+    "title": "Tomato Basil Pasta",
+    "description": "A simple tomato sauce that simmers while the pasta cooks.",
+    "minutes": 30,
+    "servings": 4,
+    "ingredients": [
+      {"name": "pasta", "quantity": 400, "unit": "g"},
+      {"name": "canned tomatoes", "quantity": 2, "unit": "can"},
+      {"name": "garlic", "quantity": 3, "unit": "clove", "note": "sliced"},
+      {"name": "olive oil", "quantity": 3, "unit": "tbsp"},
+      {"name": "basil", "quantity": 1, "unit": "handful", "note": "torn"},
+      {"name": "sugar", "quantity": 1, "unit": "pinch", "optional": true},
+      {"name": "salt"},
+      {"name": "black pepper"},
+      {"name": "parmesan", "note": "grated, to serve", "optional": true}
+    ],
+    "steps": [
+      "Warm the oil and garlic together until fragrant, about 2 minutes.",
+      "Add the tomatoes, season, and simmer for 20 minutes until thickened. Taste and add a pinch of sugar if it is sharp.",
+      "Cook the pasta in salted boiling water, then drain.",
+      "Toss the pasta with the sauce and basil. Serve with parmesan."
+    ]
+  },
+  {
+    "id": "spaghetti-carbonara",
+    "title": "Spaghetti Carbonara",
+    "description": "Eggs, parmesan and crisp bacon turn into a silky sauce without any cream.",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      {"name": "pasta", "quantity": 200, "unit": "g", "note": "spaghetti"},
+      {"name": "bacon", "quantity": 120, "unit": "g", "note": "diced"},
+      {"name": "egg", "quantity": 3, "note": "1 whole, 2 yolks"},
+      {"name": "parmesan", "quantity": 50, "unit": "g", "note": "finely grated"},
+      {"name": "black pepper", "quantity": 1, "unit": "tsp", "note": "coarsely ground"},
+      {"name": "salt"}
+    ],
+    "steps": [
+      "Cook the pasta in salted boiling water until al dente. Save a mug of the cooking water.",
+      "Fry the bacon in a dry pan until crisp, then take the pan off the heat.",
+      "Beat the egg, yolks, parmesan and pepper together.",
+      "Tip the drained pasta into the bacon pan, off the heat. Add the egg mixture and a splash of cooking water, tossing constantly until creamy."
+    ]
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "title": "Spaghetti Bolognese",
+    "description": "A slow-simmered beef and tomato sauce that freezes well.",
+    "minutes": 60,
+    "servings": 4,
+    "ingredients": [
+      {"name": "pasta", "quantity": 400, "unit": "g", "note": "spaghetti"},
+      {"name": "ground beef", "quantity": 500, "unit": "g"},
+      {"name": "onion", "quantity": 1, "note": "finely chopped"},
+      {"name": "carrot", "quantity": 1, "note": "finely chopped"},
+      {"name": "celery", "quantity": 1, "note": "stalk, finely chopped"},
+      {"name": "garlic", "quantity": 2, "unit": "clove", "note": "crushed"},
+      {"name": "canned tomatoes", "quantity": 1, "unit": "can"},
+      {"name": "tomato paste", "quantity": 2, "unit": "tbsp"},
+      {"name": "olive oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "oregano", "quantity": 1, "unit": "tsp"},
+      {"name": "salt"},
+      {"name": "black pepper"},
+      {"name": "parmesan", "note": "to serve", "optional": true}
+    ],
+    "steps": [
+      "Cook the onion, carrot and celery in the oil over medium heat until soft, about 10 minutes. Add the garlic for the last minute.",
+      "Turn up the heat, add the beef and cook until well browned.",
+      "Stir in the tomato paste, tomatoes, oregano and half a can of water. Season and simmer gently for 40 minutes.",
+      "Cook the pasta in salted boiling water, drain, and toss with the sauce."
+    ]
+  },
+  {
+    "id": "stovetop-mac-and-cheese",
+    "title": "Stovetop Mac and Cheese",
+    "description": "Creamy, cheddary and ready in the time it takes to boil the pasta.",
+    "minutes": 25,
+    "servings": 4,
+    "ingredients": [
+      {"name": "pasta", "quantity": 350, "unit": "g", "note": "macaroni"},
+      {"name": "butter", "quantity": 40, "unit": "g"},
+      {"name": "flour", "quantity": 40, "unit": "g"},
+      {"name": "milk", "quantity": 600, "unit": "ml"},
+      {"name": "cheddar", "quantity": 250, "unit": "g", "note": "grated"},
+      {"name": "mustard", "quantity": 1, "unit": "tsp", "optional": true},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Cook the pasta in salted boiling water and drain.",
+      "Melt the butter, stir in the flour and cook for 1 minute. Whisk in the milk a little at a time and simmer until thick.",
+      "Take the pan off the heat. Stir in the cheddar and mustard, and season.",
+      "Fold the pasta through the sauce."
+    ]
+  },
+  {
+    "id": "tuna-tomato-pasta",
+    "title": "Tuna Tomato Pasta",
+    "description": "Store-cupboard pasta with canned tuna, olives and a little chili.",
+    "minutes": 25,
+    "servings": 3,
+    "ingredients": [
+      {"name": "pasta", "quantity": 300, "unit": "g"},
+      {"name": "canned tuna", "quantity": 2, "unit": "can", "note": "drained"},
+      {"name": "canned tomatoes", "quantity": 1, "unit": "can"},
+      {"name": "onion", "quantity": 1, "note": "finely chopped"},
+      {"name": "garlic", "quantity": 2, "unit": "clove", "note": "crushed"},
+      {"name": "olive oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "chili flakes", "quantity": 0.25, "unit": "tsp", "optional": true},
+      {"name": "olives", "quantity": 50, "unit": "g", "note": "halved", "optional": true},
+      {"name": "salt"}
+    ],
+    "steps": [
+      "Soften the onion in the oil for 8 minutes. Add the garlic and chili flakes for 1 minute.",
+      "Add the tomatoes and simmer for 10 minutes.",
+      "Cook the pasta in salted boiling water and drain.",
+      "Stir the tuna and olives into the sauce to warm through, then toss with the pasta."
+    ]
+  },
+  {
+    "id": "mushroom-risotto",
+    "title": "Mushroom Risotto",
+    "description": "Creamy rice with browned mushrooms and parmesan.",
+    "minutes": 40,
+    "servings": 4,
+    "ingredients": [
+      {"name": "arborio rice", "quantity": 300, "unit": "g"},
+      {"name": "mushroom", "quantity": 300, "unit": "g", "note": "sliced"},
+      {"name": "onion", "quantity": 1, "note": "finely chopped"},
+      {"name": "garlic", "quantity": 2, "unit": "clove", "note": "crushed"},
+      {"name": "stock", "quantity": 1200, "unit": "ml", "note": "hot"},
+      {"name": "butter", "quantity": 40, "unit": "g"},
+      {"name": "olive oil", "quantity": 1, "unit": "tbsp"},
+      {"name": "parmesan", "quantity": 60, "unit": "g", "note": "grated"},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Brown the mushrooms in the oil and half the butter over high heat. Set aside.",
+      "Soften the onion in the same pan, then add the garlic and rice and stir for 2 minutes.",
+      "Add the hot stock a ladle at a time, stirring often, until the rice is tender, about 20 minutes.",
+      "Stir in the mushrooms, parmesan and remaining butter. Season and rest for 2 minutes before serving."
+    ]
+  },
+  {
+    "id": "egg-fried-rice",
+    "title": "Egg Fried Rice",
+    "description": "The best use for yesterday's leftover rice.",
+    "minutes": 15,
+    "servings": 2,
+    "ingredients": [
+      {"name": "rice", "quantity": 400, "unit": "g", "note": "cooked and chilled"},
+      {"name": "egg", "quantity": 3, "note": "beaten"},
+      {"name": "peas", "quantity": 100, "unit": "g"},
+      {"name": "green onion", "quantity": 3, "note": "sliced"},
+      {"name": "soy sauce", "quantity": 2, "unit": "tbsp"},
+      {"name": "vegetable oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "sesame oil", "quantity": 1, "unit": "tsp", "optional": true},
+      {"name": "carrot", "quantity": 1, "note": "finely diced", "optional": true}
+    ],
+    "steps": [
+      "Heat half the oil in a wok over high heat. Scramble the eggs until just set, then set aside.",
+      "Add the remaining oil, carrot and peas and stir-fry for 2 minutes.",
+      "Add the rice, breaking up any clumps, and fry until steaming hot throughout.",
+      "Return the eggs with the soy sauce, green onions and sesame oil. Toss and serve."
+    ]
+  },
+  {
+    "id": "chicken-stir-fry",
+    "title": "Chicken Stir-Fry",
+    "description": "Quick chicken and crunchy vegetables in a glossy soy-ginger sauce.",
+    "minutes": 25,
+    "servings": 3,
+    "ingredients": [
+      {"name": "chicken", "quantity": 400, "unit": "g", "note": "breast or thigh, sliced"},
+      {"name": "bell pepper", "quantity": 1, "note": "sliced"},
+      {"name": "broccoli", "quantity": 200, "unit": "g", "note": "small florets"},
+      {"name": "garlic", "quantity": 2, "unit": "clove", "note": "crushed"},
+      {"name": "ginger", "quantity": 1, "unit": "tbsp", "note": "grated"},
+      {"name": "soy sauce", "quantity": 4, "unit": "tbsp"},
+      {"name": "honey", "quantity": 1, "unit": "tbsp"},
+      {"name": "cornstarch", "quantity": 1, "unit": "tbsp"},
+      {"name": "vegetable oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "rice", "quantity": 200, "unit": "g", "note": "to serve"}
+    ],
+    "steps": [
+      "Start cooking the rice. Mix the soy sauce, honey, cornstarch and 4 tbsp water.",
+      "Stir-fry the chicken in the oil over high heat until browned and cooked through. Set aside.",
+      "Stir-fry the broccoli and pepper for 4 minutes, adding a splash of water to help them steam. Add the garlic and ginger for 1 minute.",
+      "Return the chicken, pour in the sauce and toss until thick and glossy. Serve over the rice."
+    ]
+  },
+  {
+    "id": "beef-and-broccoli",
+    "title": "Beef and Broccoli",
+    "description": "Tender strips of beef and broccoli in a savory garlic sauce.",
+    "minutes": 30,
+    "servings": 3,
+    "ingredients": [
+      {"name": "beef", "quantity": 400, "unit": "g", "note": "steak, thinly sliced"},
+      {"name": "broccoli", "quantity": 350, "unit": "g", "note": "florets"},
+      {"name": "garlic", "quantity": 3, "unit": "clove", "note": "crushed"},
+      {"name": "ginger", "quantity": 1, "unit": "tbsp", "note": "grated"},
+      {"name": "soy sauce", "quantity": 5, "unit": "tbsp"},
+      {"name": "brown sugar", "quantity": 2, "unit": "tbsp"},
+      {"name": "cornstarch", "quantity": 2, "unit": "tbsp"},
+      {"name": "vegetable oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "rice", "quantity": 200, "unit": "g", "note": "to serve"}
+    ],
+    "steps": [
+      "Start cooking the rice. Toss the beef with 1 tbsp of the soy sauce and half the cornstarch.",
+      "Mix the remaining soy sauce and cornstarch with the sugar and 100 ml water.",
+      "Sear the beef in the oil over high heat for 2 minutes and set aside.",
+      "Steam-fry the broccoli with a splash of water for 3 minutes. Add the garlic and ginger, then the sauce and beef, and cook until thickened. Serve over the rice."
+    ]
+  },
+  {
+    "id": "peanut-noodles",
+    "title": "Peanut Noodles",
+    "description": "Noodles in a savory peanut sauce, good hot or cold.",
+    "minutes": 15,
+    "servings": 2,
+    "ingredients": [
+      {"name": "noodles", "quantity": 200, "unit": "g"},
+      {"name": "peanut butter", "quantity": 3, "unit": "tbsp"},
+      {"name": "soy sauce", "quantity": 2, "unit": "tbsp"},
+      {"name": "honey", "quantity": 1, "unit": "tbsp"},
+      {"name": "lime", "quantity": 1, "note": "juiced"},
+      {"name": "garlic", "quantity": 1, "unit": "clove", "note": "finely grated"},
+      {"name": "hot sauce", "quantity": 1, "unit": "tsp", "optional": true},
+      {"name": "cucumber", "quantity": 0.5, "note": "in matchsticks", "optional": true},
+      {"name": "green onion", "quantity": 2, "note": "sliced", "optional": true}
+    ],
+    "steps": [
+      "Cook the noodles following the packet instructions. Save a little cooking water, then drain.",
+      "Whisk the peanut butter, soy sauce, honey, lime juice, garlic and hot sauce with enough cooking water to make a pourable sauce.",
+      "Toss the noodles in the sauce and top with the cucumber and green onions."
+    ]
+  },
+  {
+    "id": "thai-style-red-chicken-curry",
+    "title": "Thai-Style Red Chicken Curry",
+    "description": "Chicken and peppers simmered in coconut milk and curry paste.",
+    "minutes": 30,
+    "servings": 4,
+    "ingredients": [
+      {"name": "chicken", "quantity": 500, "unit": "g", "note": "breast or thigh, in bite-size pieces"},
+      {"name": "coconut milk", "quantity": 1, "unit": "can"},
+      {"name": "curry paste", "quantity": 3, "unit": "tbsp", "note": "red"},
+      {"name": "bell pepper", "quantity": 1, "note": "sliced"},
+      {"name": "vegetable oil", "quantity": 1, "unit": "tbsp"},
+      {"name": "brown sugar", "quantity": 1, "unit": "tbsp"},
+      {"name": "soy sauce", "quantity": 1, "unit": "tbsp"},
+      {"name": "lime", "quantity": 1, "note": "juiced"},
+      {"name": "rice", "quantity": 300, "unit": "g", "note": "to serve"},
+      {"name": "basil", "quantity": 1, "unit": "handful", "optional": true}
+    ],
+    "steps": [
+      "Start cooking the rice. Fry the curry paste in the oil for 1 minute until fragrant.",
+      "Add the coconut milk and bring to a simmer. Add the chicken and cook for 10 minutes.",
+      "Add the pepper, sugar and soy sauce and simmer until the chicken is cooked through, about 5 minutes more.",
+      "Stir in the lime juice and basil. Serve with the rice."
+    ]
+  },
+  {
+    "id": "chickpea-curry",
+    "title": "Chickpea Curry",
+    "description": "A gently spiced coconut and tomato curry built on canned chickpeas.",
+    "minutes": 35,
+    "servings": 4,
+    "ingredients": [
+      {"name": "chickpeas", "quantity": 2, "unit": "can", "note": "drained"},
+      {"name": "canned tomatoes", "quantity": 1, "unit": "can"},
+      {"name": "coconut milk", "quantity": 1, "unit": "can"},
+      {"name": "onion", "quantity": 1, "note": "chopped"},
+      {"name": "garlic", "quantity": 3, "unit": "clove", "note": "crushed"},
+      {"name": "ginger", "quantity": 1, "unit": "tbsp", "note": "grated"},
+      {"name": "curry powder", "quantity": 2, "unit": "tbsp"},
+      {"name": "vegetable oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "spinach", "quantity": 100, "unit": "g", "optional": true},
+      {"name": "salt"},
+      {"name": "rice", "quantity": 300, "unit": "g", "note": "to serve"}
+    ],
+    "steps": [
+      "Start cooking the rice. Soften the onion in the oil for 8 minutes.",
+      "Add the garlic, ginger and curry powder and stir for 1 minute.",
+      "Add the tomatoes, coconut milk and chickpeas. Simmer for 20 minutes and season with salt.",
+      "Stir in the spinach until wilted. Serve with the rice."
+    ]
+  },
+  {
+    "id": "red-lentil-dal",
+    "title": "Red Lentil Dal",
+    "description": "Soft spiced lentils finished with sizzling garlic and cumin.",
+    "minutes": 35,
+    "servings": 4,
+    "ingredients": [
+      {"name": "lentils", "quantity": 250, "unit": "g", "note": "red, rinsed"},
+      {"name": "onion", "quantity": 1, "note": "finely chopped"},
+      {"name": "garlic", "quantity": 4, "unit": "clove", "note": "sliced"},
+      {"name": "ginger", "quantity": 1, "unit": "tbsp", "note": "grated"},
+      {"name": "turmeric", "quantity": 1, "unit": "tsp"},
+      {"name": "cumin", "quantity": 2, "unit": "tsp"},
+      {"name": "garam masala", "quantity": 1, "unit": "tsp"},
+      {"name": "butter", "quantity": 3, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "chili pepper", "quantity": 1, "note": "sliced", "optional": true},
+      {"name": "cilantro", "quantity": 1, "unit": "handful", "note": "chopped", "optional": true}
+    ],
+    "steps": [
+      "Simmer the lentils, turmeric and ginger in 1 litre of water for 20 minutes, until soft. Season well with salt.",
+      "Meanwhile, fry the onion in the butter until deep golden, about 12 minutes.",
+      "Add the garlic, cumin and chili to the onion and cook for 2 minutes.",
+      "Stir the onion mixture and garam masala into the lentils. Top with cilantro."
+    ]
+  },
+  {
+    "id": "chili-con-carne",
+    "title": "Chili con Carne",
+    "description": "A big pot of beef and bean chili.",
+    "minutes": 60,
+    "servings": 6,
+    "ingredients": [
+      {"name": "ground beef", "quantity": 500, "unit": "g"},
+      {"name": "kidney beans", "quantity": 2, "unit": "can", "note": "drained"},
+      {"name": "canned tomatoes", "quantity": 2, "unit": "can"},
+      {"name": "onion", "quantity": 2, "note": "chopped"},
+      {"name": "bell pepper", "quantity": 1, "note": "chopped"},
+      {"name": "garlic", "quantity": 3, "unit": "clove", "note": "crushed"},
+      {"name": "chili powder", "quantity": 2, "unit": "tbsp"},
+      {"name": "cumin", "quantity": 2, "unit": "tsp"},
+      {"name": "tomato paste", "quantity": 2, "unit": "tbsp"},
+      {"name": "vegetable oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "sour cream", "note": "to serve", "optional": true},
+      {"name": "cheddar", "note": "grated, to serve", "optional": true}
+    ],
+    "steps": [
+      "Soften the onions and pepper in the oil for 10 minutes.",
+      "Add the beef and brown it well. Stir in the garlic, chili powder, cumin and tomato paste for 1 minute.",
+      "Add the tomatoes and beans. Season and simmer for 40 minutes, adding water if it looks dry.",
+      "Serve with sour cream and cheddar."
+    ]
+  },
+  {
+    "id": "black-bean-tacos",
+    "title": "Black Bean Tacos",
+    "description": "Smoky beans, avocado and lime in warm tortillas.",
+    "minutes": 20,
+    "servings": 3,
+    "ingredients": [
+      {"name": "black beans", "quantity": 2, "unit": "can", "note": "drained"},
+      {"name": "tortilla", "quantity": 8, "note": "small"},
+      {"name": "onion", "quantity": 1, "note": "finely chopped"},
+      {"name": "cumin", "quantity": 1, "unit": "tsp"},
+      {"name": "paprika", "quantity": 1, "unit": "tsp"},
+      {"name": "avocado", "quantity": 1, "note": "sliced"},
+      {"name": "lime", "quantity": 1, "note": "in wedges"},
+      {"name": "vegetable oil", "quantity": 1, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "cilantro", "quantity": 1, "unit": "handful", "optional": true},
+      {"name": "feta", "quantity": 50, "unit": "g", "note": "crumbled", "optional": true},
+      {"name": "hot sauce", "optional": true}
+    ],
+    "steps": [
+      "Soften the onion in the oil for 6 minutes. Add the cumin and paprika for 1 minute.",
+      "Add the beans and a splash of water. Cook for 5 minutes, mashing some of them, and season.",
+      "Warm the tortillas in a dry pan.",
+      "Fill with the beans and avocado, squeeze over the lime, and add any toppings."
+    ]
+  },
+  {
+    "id": "chicken-fajitas",
+    "title": "Chicken Fajitas",
+    "description": "Sizzling chicken, peppers and onions to pile into tortillas.",
+    "minutes": 30,
+    "servings": 4,
+    "ingredients": [
+      {"name": "chicken", "quantity": 500, "unit": "g", "note": "breast, in strips"},
+      {"name": "bell pepper", "quantity": 2, "note": "sliced"},
+      {"name": "onion", "quantity": 1, "note": "sliced"},
+      {"name": "tortilla", "quantity": 8},
+      {"name": "paprika", "quantity": 2, "unit": "tsp"},
+      {"name": "cumin", "quantity": 2, "unit": "tsp"},
+      {"name": "chili powder", "quantity": 1, "unit": "tsp"},
+      {"name": "lime", "quantity": 1},
+      {"name": "vegetable oil", "quantity": 3, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "sour cream", "note": "to serve", "optional": true},
+      {"name": "avocado", "quantity": 1, "note": "sliced", "optional": true}
+    ],
+    "steps": [
+      "Toss the chicken with the spices, a good pinch of salt, half the lime juice and 1 tbsp of the oil.",
+      "Cook the peppers and onion in the remaining oil over high heat until charred at the edges. Set aside.",
+      "Cook the chicken in the same pan for 6 to 8 minutes, until cooked through.",
+      "Return the vegetables, squeeze over the remaining lime, and serve in warm tortillas."
+    ]
+  },
+  {
+    "id": "cheese-quesadillas",
+    "title": "Cheese Quesadillas",
+    "description": "Crisp tortillas and melted cheese, plus whatever needs using up.",
+    "minutes": 15,
+    "servings": 2,
+    "ingredients": [
+      {"name": "tortilla", "quantity": 4},
+      {"name": "cheddar", "quantity": 150, "unit": "g", "note": "grated"},
+      {"name": "green onion", "quantity": 2, "note": "sliced", "optional": true},
+      {"name": "black beans", "quantity": 0.5, "unit": "can", "note": "drained", "optional": true},
+      {"name": "corn", "quantity": 0.5, "unit": "can", "note": "drained", "optional": true},
+      {"name": "vegetable oil", "quantity": 1, "unit": "tbsp"}
+    ],
+    "steps": [
+      "Scatter the cheese and any fillings over two of the tortillas. Top with the other two.",
+      "Heat a little oil in a pan over medium heat. Cook each quesadilla for 2 to 3 minutes a side, until crisp and melted.",
+      "Rest for a minute, then cut into wedges."
+    ]
+  },
+  {
+    "id": "guacamole",
+    "title": "Guacamole",
+    "description": "Chunky, limey and best eaten straight away.",
+    "minutes": 10,
+    "servings": 4,
+    "ingredients": [
+      {"name": "avocado", "quantity": 3, "note": "ripe"},
+      {"name": "lime", "quantity": 1, "note": "juiced"},
+      {"name": "onion", "quantity": 0.5, "note": "very finely chopped"},
+      {"name": "tomato", "quantity": 1, "note": "seeded and diced", "optional": true},
+      {"name": "chili pepper", "quantity": 1, "note": "finely chopped", "optional": true},
+      {"name": "cilantro", "quantity": 1, "unit": "handful", "note": "chopped"},
+      {"name": "salt"}
+    ],
+    "steps": [
+      "Mash the avocados with the lime juice and a good pinch of salt, leaving some chunks.",
+      "Fold in the onion, cilantro, tomato and chili. Taste and adjust the salt and lime."
+    ]
+  },
+  {
+    "id": "shakshuka",
+    "title": "Shakshuka",
+    "description": "Eggs poached in a spiced tomato and pepper sauce.",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      {"name": "egg", "quantity": 4},
+      {"name": "canned tomatoes", "quantity": 1, "unit": "can"},
+      {"name": "onion", "quantity": 1, "note": "sliced"},
+      {"name": "bell pepper", "quantity": 1, "note": "sliced"},
+      {"name": "garlic", "quantity": 3, "unit": "clove", "note": "crushed"},
+      {"name": "cumin", "quantity": 1, "unit": "tsp"},
+      {"name": "paprika", "quantity": 1, "unit": "tsp"},
+      {"name": "olive oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "feta", "quantity": 50, "unit": "g", "note": "crumbled", "optional": true},
+      {"name": "bread", "note": "to serve", "optional": true}
+    ],
+    "steps": [
+      "Soften the onion and pepper in the oil for 10 minutes. Add the garlic, cumin and paprika for 1 minute.",
+      "Add the tomatoes, season, and simmer for 10 minutes until thick.",
+      "Make four wells and crack in the eggs. Cover and cook until the whites are set, about 6 minutes.",
+      "Top with feta and serve with bread."
+    ]
+  },
+  {
+    "id": "cheese-omelette",
+    "title": "Cheese Omelette",
+    "description": "Three eggs, a little butter and five minutes.",
+    "minutes": 10,
+    "servings": 1,
+    "ingredients": [
+      {"name": "egg", "quantity": 3},
+      {"name": "butter", "quantity": 1, "unit": "tbsp"},
+      {"name": "cheddar", "quantity": 30, "unit": "g", "note": "grated"},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Beat the eggs with a pinch of salt and pepper.",
+      "Melt the butter in a non-stick pan over medium heat until it foams. Pour in the eggs and draw the edges to the center as they set.",
+      "While the top is still slightly soft, add the cheese, fold and slide onto a plate."
+    ]
+  },
+  {
+    "id": "vegetable-frittata",
+    "title": "Vegetable Frittata",
+    "description": "A sliceable baked omelette that welcomes leftover vegetables.",
+    "minutes": 30,
+    "servings": 4,
+    "ingredients": [
+      {"name": "egg", "quantity": 8},
+      {"name": "onion", "quantity": 1, "note": "sliced"},
+      {"name": "zucchini", "quantity": 1, "note": "sliced"},
+      {"name": "bell pepper", "quantity": 1, "note": "diced"},
+      {"name": "feta", "quantity": 75, "unit": "g", "note": "crumbled"},
+      {"name": "olive oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Heat the oven to 180°C (350°F).",
+      "Cook the onion, zucchini and pepper in the oil in an oven-safe pan until soft and golden, about 10 minutes.",
+      "Beat the eggs with salt and pepper and pour them over the vegetables. Scatter over the feta.",
+      "Cook on the stove for 3 minutes, then bake for 10 to 12 minutes until just set."
+    ]
+  },
+  {
+    "id": "french-toast",
+    "title": "French Toast",
+    "description": "Custardy inside, golden outside, and ideal for stale bread.",
+    "minutes": 15,
+    "servings": 2,
+    "ingredients": [
+      {"name": "bread", "quantity": 4, "unit": "slice", "note": "thick"},
+      {"name": "egg", "quantity": 2},
+      {"name": "milk", "quantity": 120, "unit": "ml"},
+      {"name": "cinnamon", "quantity": 1, "unit": "tsp"},
+      {"name": "vanilla extract", "quantity": 1, "unit": "tsp", "optional": true},
+      {"name": "butter", "quantity": 1, "unit": "tbsp"},
+      {"name": "honey", "note": "to serve", "optional": true}
+    ],
+    "steps": [
+      "Whisk the eggs, milk, cinnamon and vanilla in a shallow dish.",
+      "Soak the bread for about 30 seconds a side.",
+      "Fry in the butter over medium heat until golden, about 3 minutes a side. Serve with honey."
+    ]
+  },
+  {
+    "id": "fluffy-pancakes",
+    "title": "Fluffy Pancakes",
+    "description": "Thick weekend pancakes from baking basics.",
+    "minutes": 20,
+    "servings": 4,
+    "ingredients": [
+      {"name": "flour", "quantity": 200, "unit": "g"},
+      {"name": "baking powder", "quantity": 1, "unit": "tbsp"},
+      {"name": "sugar", "quantity": 2, "unit": "tbsp"},
+      {"name": "salt", "quantity": 0.5, "unit": "tsp"},
+      {"name": "milk", "quantity": 300, "unit": "ml"},
+      {"name": "egg", "quantity": 1},
+      {"name": "butter", "quantity": 40, "unit": "g", "note": "melted, plus extra for the pan"}
+    ],
+    "steps": [
+      "Whisk the flour, baking powder, sugar and salt together.",
+      "Beat the milk, egg and melted butter, then stir into the dry ingredients until just combined. A few lumps are fine.",
+      "Cook spoonfuls in a lightly buttered pan over medium heat. Flip when bubbles form on top and cook for 1 minute more."
+    ]
+  },
+  {
+    "id": "overnight-oats",
+    "title": "Overnight Oats",
+    "description": "Stir together tonight, eat tomorrow.",
+    "minutes": 5,
+    "servings": 1,
+    "ingredients": [
+      {"name": "oats", "quantity": 50, "unit": "g"},
+      {"name": "milk", "quantity": 120, "unit": "ml"},
+      {"name": "yogurt", "quantity": 60, "unit": "g"},
+      {"name": "honey", "quantity": 1, "unit": "tsp"},
+      {"name": "banana", "quantity": 1, "note": "sliced", "optional": true},
+      {"name": "cinnamon", "quantity": 1, "unit": "pinch", "optional": true}
+    ],
+    "steps": [
+      "Stir the oats, milk, yogurt, honey and cinnamon together in a jar.",
+      "Cover and chill overnight, or for at least 4 hours. Top with the banana."
+    ]
+  },
+  {
+    "id": "banana-bread",
+    "title": "Banana Bread",
+    "description": "The reason to keep overripe bananas.",
+    "minutes": 75,
+    "servings": 8,
+    "ingredients": [
+      {"name": "banana", "quantity": 3, "note": "very ripe, mashed"},
+      {"name": "flour", "quantity": 200, "unit": "g"},
+      {"name": "sugar", "quantity": 150, "unit": "g"},
+      {"name": "butter", "quantity": 80, "unit": "g", "note": "melted"},
+      {"name": "egg", "quantity": 1},
+      {"name": "baking soda", "quantity": 1, "unit": "tsp"},
+      {"name": "salt", "quantity": 0.5, "unit": "tsp"},
+      {"name": "vanilla extract", "quantity": 1, "unit": "tsp", "optional": true},
+      {"name": "walnuts", "quantity": 60, "unit": "g", "note": "chopped", "optional": true}
+    ],
+    "steps": [
+      "Heat the oven to 175°C (350°F) and line a loaf tin.",
+      "Mix the bananas with the butter, sugar, egg and vanilla.",
+      "Fold in the flour, baking soda and salt until just combined, then the walnuts.",
+      "Bake for 55 to 60 minutes, until a skewer comes out clean. Cool in the tin for 10 minutes."
+    ]
+  },
+  {
+    "id": "grilled-cheese-sandwich",
+    "title": "Grilled Cheese Sandwich",
+    "description": "Buttery, crisp and gooey.",
+    "minutes": 10,
+    "servings": 1,
+    "ingredients": [
+      {"name": "bread", "quantity": 2, "unit": "slice"},
+      {"name": "cheddar", "quantity": 60, "unit": "g", "note": "sliced"},
+      {"name": "butter", "quantity": 1, "unit": "tbsp", "note": "soft"},
+      {"name": "mustard", "quantity": 1, "unit": "tsp", "optional": true}
+    ],
+    "steps": [
+      "Butter one side of each slice of bread. Spread mustard on the other sides.",
+      "Sandwich the cheese inside, with the buttered sides facing out.",
+      "Cook over medium-low heat for 3 to 4 minutes a side, until deep golden and melted."
+    ]
+  },
+  {
+    "id": "creamy-tomato-soup",
+    "title": "Creamy Tomato Soup",
+    "description": "Smooth, comforting, and very happy next to a grilled cheese.",
+    "minutes": 35,
+    "servings": 4,
+    "ingredients": [
+      {"name": "canned tomatoes", "quantity": 2, "unit": "can"},
+      {"name": "onion", "quantity": 1, "note": "chopped"},
+      {"name": "garlic", "quantity": 2, "unit": "clove", "note": "crushed"},
+      {"name": "stock", "quantity": 500, "unit": "ml"},
+      {"name": "heavy cream", "quantity": 100, "unit": "ml"},
+      {"name": "butter", "quantity": 2, "unit": "tbsp"},
+      {"name": "sugar", "quantity": 1, "unit": "tsp"},
+      {"name": "salt"},
+      {"name": "black pepper"},
+      {"name": "basil", "quantity": 1, "unit": "handful", "optional": true}
+    ],
+    "steps": [
+      "Soften the onion in the butter for 8 minutes. Add the garlic for 1 minute.",
+      "Add the tomatoes, stock and sugar. Simmer for 20 minutes.",
+      "Blend until smooth, stir in the cream and season. Top with basil."
+    ]
+  },
+  {
+    "id": "lentil-soup",
+    "title": "Lentil Soup",
+    "description": "Hearty, cheap and better the next day.",
+    "minutes": 45,
+    "servings": 4,
+    "ingredients": [
+      {"name": "lentils", "quantity": 250, "unit": "g", "note": "green or brown"},
+      {"name": "onion", "quantity": 1, "note": "chopped"},
+      {"name": "carrot", "quantity": 2, "note": "diced"},
+      {"name": "celery", "quantity": 2, "note": "stalks, diced"},
+      {"name": "garlic", "quantity": 3, "unit": "clove", "note": "crushed"},
+      {"name": "canned tomatoes", "quantity": 1, "unit": "can"},
+      {"name": "stock", "quantity": 1200, "unit": "ml"},
+      {"name": "cumin", "quantity": 1, "unit": "tsp"},
+      {"name": "olive oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "lemon", "quantity": 0.5, "note": "juiced", "optional": true}
+    ],
+    "steps": [
+      "Soften the onion, carrots and celery in the oil for 10 minutes. Add the garlic and cumin for 1 minute.",
+      "Add the lentils, tomatoes and stock. Simmer for 30 minutes, until the lentils are tender.",
+      "Season, blend a third of it if you like it thicker, and finish with lemon juice."
+    ]
+  },
+  {
+    "id": "minestrone",
+    "title": "Minestrone",
+    "description": "Italian vegetable soup with beans and pasta.",
+    "minutes": 45,
+    "servings": 6,
+    "ingredients": [
+      {"name": "onion", "quantity": 1, "note": "chopped"},
+      {"name": "carrot", "quantity": 2, "note": "diced"},
+      {"name": "celery", "quantity": 2, "note": "stalks, diced"},
+      {"name": "zucchini", "quantity": 1, "note": "diced"},
+      {"name": "garlic", "quantity": 2, "unit": "clove", "note": "crushed"},
+      {"name": "canned tomatoes", "quantity": 1, "unit": "can"},
+      {"name": "white beans", "quantity": 1, "unit": "can", "note": "drained"},
+      {"name": "pasta", "quantity": 100, "unit": "g", "note": "small shapes"},
+      {"name": "stock", "quantity": 1500, "unit": "ml"},
+      {"name": "olive oil", "quantity": 3, "unit": "tbsp"},
+      {"name": "oregano", "quantity": 1, "unit": "tsp"},
+      {"name": "salt"},
+      {"name": "parmesan", "note": "to serve", "optional": true}
+    ],
+    "steps": [
+      "Soften the onion, carrots and celery in the oil for 10 minutes. Add the zucchini, garlic and oregano for 2 minutes.",
+      "Add the tomatoes and stock and simmer for 15 minutes.",
+      "Add the beans and pasta and cook until the pasta is tender. Season and serve with parmesan."
+    ]
+  },
+  {
+    "id": "leek-and-potato-soup",
+    "title": "Leek and Potato Soup",
+    "description": "Silky and simple, hot or chilled.",
+    "minutes": 35,
+    "servings": 4,
+    "ingredients": [
+      {"name": "leek", "quantity": 3, "note": "sliced and washed"},
+      {"name": "potato", "quantity": 500, "unit": "g", "note": "peeled and diced"},
+      {"name": "stock", "quantity": 1000, "unit": "ml"},
+      {"name": "butter", "quantity": 40, "unit": "g"},
+      {"name": "heavy cream", "quantity": 100, "unit": "ml", "optional": true},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Cook the leeks gently in the butter with a pinch of salt for 10 minutes, without browning.",
+      "Add the potatoes and stock and simmer for 15 minutes, until very soft.",
+      "Blend until smooth. Stir in the cream and season with salt and pepper."
+    ]
+  },
+  {
+    "id": "chicken-noodle-soup",
+    "title": "Chicken Noodle Soup",
+    "description": "The classic for colds and rainy days.",
+    "minutes": 45,
+    "servings": 4,
+    "ingredients": [
+      {"name": "chicken", "quantity": 500, "unit": "g", "note": "thighs or breast"},
+      {"name": "noodles", "quantity": 150, "unit": "g", "note": "egg"},
+      {"name": "onion", "quantity": 1, "note": "chopped"},
+      {"name": "carrot", "quantity": 3, "note": "sliced"},
+      {"name": "celery", "quantity": 2, "note": "stalks, sliced"},
+      {"name": "garlic", "quantity": 2, "unit": "clove", "note": "crushed"},
+      {"name": "stock", "quantity": 1500, "unit": "ml"},
+      {"name": "olive oil", "quantity": 1, "unit": "tbsp"},
+      {"name": "bay leaf", "quantity": 1, "optional": true},
+      {"name": "salt"},
+      {"name": "black pepper"},
+      {"name": "parsley", "quantity": 1, "unit": "handful", "note": "chopped", "optional": true}
+    ],
+    "steps": [
+      "Soften the onion, carrots and celery in the oil for 8 minutes. Add the garlic for 1 minute.",
+      "Add the stock, bay leaf and chicken. Simmer for 20 minutes, until the chicken is cooked through.",
+      "Lift out the chicken, shred it, and return it to the pot with the noodles. Cook until the noodles are tender.",
+      "Season and finish with parsley."
+    ]
+  },
+  {
+    "id": "greek-salad",
+    "title": "Greek Salad",
+    "description": "Tomatoes, cucumber, olives and feta with a sharp oregano dressing.",
+    "minutes": 15,
+    "servings": 4,
+    "ingredients": [
+      {"name": "tomato", "quantity": 4, "note": "in wedges"},
+      {"name": "cucumber", "quantity": 1, "note": "thickly sliced"},
+      {"name": "onion", "quantity": 0.5, "note": "red, thinly sliced"},
+      {"name": "feta", "quantity": 150, "unit": "g"},
+      {"name": "olives", "quantity": 80, "unit": "g"},
+      {"name": "olive oil", "quantity": 4, "unit": "tbsp"},
+      {"name": "vinegar", "quantity": 1, "unit": "tbsp", "note": "red wine"},
+      {"name": "oregano", "quantity": 1, "unit": "tsp"},
+      {"name": "salt"}
+    ],
+    "steps": [
+      "Combine the tomatoes, cucumber, onion and olives in a wide bowl.",
+      "Dress with the oil, vinegar and a little salt.",
+      "Top with the feta and oregano."
+    ]
+  },
+  {
+    "id": "chickpea-salad",
+    "title": "Chickpea Salad",
+    "description": "A crunchy, lemony lunch that keeps for a couple of days.",
+    "minutes": 15,
+    "servings": 3,
+    "ingredients": [
+      {"name": "chickpeas", "quantity": 2, "unit": "can", "note": "drained"},
+      {"name": "cucumber", "quantity": 1, "note": "diced"},
+      {"name": "tomato", "quantity": 2, "note": "diced"},
+      {"name": "onion", "quantity": 0.5, "note": "red, finely chopped"},
+      {"name": "lemon", "quantity": 1, "note": "juiced"},
+      {"name": "olive oil", "quantity": 3, "unit": "tbsp"},
+      {"name": "parsley", "quantity": 1, "unit": "handful", "note": "chopped"},
+      {"name": "salt"},
+      {"name": "black pepper"},
+      {"name": "feta", "quantity": 100, "unit": "g", "note": "crumbled", "optional": true}
+    ],
+    "steps": [
+      "Whisk the lemon juice and oil with salt and pepper in a large bowl.",
+      "Add everything else and toss well. Leave for 10 minutes before eating if you can."
+    ]
+  },
+  {
+    "id": "tuna-salad-sandwich",
+    "title": "Tuna Salad Sandwich",
+    "description": "The lunchbox staple.",
+    "minutes": 10,
+    "servings": 2,
+    "ingredients": [
+      {"name": "canned tuna", "quantity": 1, "unit": "can", "note": "drained"},
+      {"name": "mayonnaise", "quantity": 3, "unit": "tbsp"},
+      {"name": "celery", "quantity": 1, "note": "stalk, finely diced"},
+      {"name": "bread", "quantity": 4, "unit": "slice"},
+      {"name": "mustard", "quantity": 1, "unit": "tsp", "optional": true},
+      {"name": "black pepper"},
+      {"name": "lettuce", "quantity": 2, "unit": "leaf", "optional": true}
+    ],
+    "steps": [
+      "Mix the tuna, mayonnaise, celery, mustard and a good grind of pepper.",
+      "Pile onto the bread with the lettuce and sandwich together."
+    ]
+  },
+  {
+    "id": "sheet-pan-chicken-and-potatoes",
+    "title": "Sheet-Pan Chicken and Potatoes",
+    "description": "Crisp-skinned chicken roasted on a bed of lemony potatoes.",
+    "minutes": 55,
+    "servings": 4,
+    "ingredients": [
+      {"name": "chicken", "quantity": 8, "note": "thighs or drumsticks"},
+      {"name": "potato", "quantity": 800, "unit": "g", "note": "in chunks"},
+      {"name": "onion", "quantity": 1, "note": "in wedges"},
+      {"name": "garlic", "quantity": 5, "unit": "clove", "note": "whole, unpeeled"},
+      {"name": "lemon", "quantity": 1},
+      {"name": "olive oil", "quantity": 3, "unit": "tbsp"},
+      {"name": "rosemary", "quantity": 1, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Heat the oven to 210°C (410°F).",
+      "Toss the potatoes, onion and garlic with the oil, rosemary, salt and pepper on a large tray. Nestle the chicken on top, skin side up, and squeeze over the lemon.",
+      "Roast for 45 minutes, until the potatoes are golden and the chicken reaches 74°C (165°F) inside."
+    ]
+  },
+  {
+    "id": "lemon-baked-salmon",
+    "title": "Lemon Baked Salmon",
+    "description": "Barely any washing-up and very hard to get wrong.",
+    "minutes": 20,
+    "servings": 2,
+    "ingredients": [
+      {"name": "salmon", "quantity": 2, "note": "fillets"},
+      {"name": "lemon", "quantity": 1},
+      {"name": "garlic", "quantity": 1, "unit": "clove", "note": "crushed"},
+      {"name": "olive oil", "quantity": 1, "unit": "tbsp"},
+      {"name": "broccoli", "quantity": 200, "unit": "g", "note": "florets"},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Heat the oven to 200°C (400°F).",
+      "Toss the broccoli with half the oil and some salt on a tray and roast for 5 minutes.",
+      "Rub the salmon with the garlic, remaining oil, salt and pepper. Add it to the tray with a few lemon slices on top.",
+      "Bake for 10 to 12 minutes, until the salmon flakes easily. Squeeze over the remaining lemon."
+    ]
+  },
+  {
+    "id": "fish-tacos",
+    "title": "Fish Tacos",
+    "description": "Spiced white fish with crunchy cabbage and limey yogurt.",
+    "minutes": 25,
+    "servings": 3,
+    "ingredients": [
+      {"name": "white fish", "quantity": 400, "unit": "g"},
+      {"name": "tortilla", "quantity": 8, "note": "small"},
+      {"name": "cabbage", "quantity": 200, "unit": "g", "note": "finely shredded"},
+      {"name": "yogurt", "quantity": 100, "unit": "g"},
+      {"name": "lime", "quantity": 2},
+      {"name": "paprika", "quantity": 1, "unit": "tsp"},
+      {"name": "cumin", "quantity": 1, "unit": "tsp"},
+      {"name": "vegetable oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "avocado", "quantity": 1, "note": "sliced", "optional": true},
+      {"name": "hot sauce", "optional": true}
+    ],
+    "steps": [
+      "Toss the cabbage with the juice of one lime and a pinch of salt. Stir the juice of half the other lime into the yogurt.",
+      "Rub the fish with the paprika, cumin and salt. Fry in the oil for about 3 minutes a side, until it flakes.",
+      "Warm the tortillas and fill with the cabbage, fish and yogurt. Serve with the remaining lime."
+    ]
+  },
+  {
+    "id": "garlic-butter-shrimp",
+    "title": "Garlic Butter Shrimp",
+    "description": "Ten minutes at the stove, and all the sauce you can mop up.",
+    "minutes": 15,
+    "servings": 2,
+    "ingredients": [
+      {"name": "shrimp", "quantity": 350, "unit": "g", "note": "peeled"},
+      {"name": "garlic", "quantity": 4, "unit": "clove", "note": "crushed"},
+      {"name": "butter", "quantity": 40, "unit": "g"},
+      {"name": "olive oil", "quantity": 1, "unit": "tbsp"},
+      {"name": "lemon", "quantity": 0.5, "note": "juiced"},
+      {"name": "chili flakes", "quantity": 0.25, "unit": "tsp", "optional": true},
+      {"name": "parsley", "quantity": 1, "unit": "handful", "note": "chopped", "optional": true},
+      {"name": "salt"},
+      {"name": "bread", "note": "to serve", "optional": true}
+    ],
+    "steps": [
+      "Heat the oil in a wide pan over high heat. Season the shrimp and sear for 1 minute a side. Set aside.",
+      "Lower the heat, melt the butter and cook the garlic and chili flakes for 1 minute.",
+      "Return the shrimp and cook until pink all the way through. Finish with the lemon juice and parsley."
+    ]
+  },
+  {
+    "id": "cottage-pie",
+    "title": "Cottage Pie",
+    "description": "Savory beef under a golden mashed potato lid.",
+    "minutes": 75,
+    "servings": 6,
+    "ingredients": [
+      {"name": "ground beef", "quantity": 500, "unit": "g"},
+      {"name": "potato", "quantity": 900, "unit": "g", "note": "peeled and chunked"},
+      {"name": "onion", "quantity": 1, "note": "chopped"},
+      {"name": "carrot", "quantity": 2, "note": "diced"},
+      {"name": "peas", "quantity": 100, "unit": "g"},
+      {"name": "tomato paste", "quantity": 2, "unit": "tbsp"},
+      {"name": "stock", "quantity": 300, "unit": "ml", "note": "beef"},
+      {"name": "butter", "quantity": 50, "unit": "g"},
+      {"name": "milk", "quantity": 80, "unit": "ml"},
+      {"name": "vegetable oil", "quantity": 1, "unit": "tbsp"},
+      {"name": "worcestershire sauce", "quantity": 1, "unit": "tbsp", "optional": true},
+      {"name": "flour", "quantity": 1, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Boil the potatoes in salted water until tender. Drain and mash with the butter, milk and seasoning.",
+      "Meanwhile, soften the onion and carrots in the oil for 8 minutes. Add the beef and brown it well.",
+      "Stir in the flour, tomato paste, stock and worcestershire sauce. Simmer for 15 minutes until thick, then add the peas and season.",
+      "Heat the oven to 200°C (400°F). Spoon the filling into a dish, top with the mash and bake for 25 minutes until golden."
+    ]
+  },
+  {
+    "id": "sausage-and-peppers",
+    "title": "Sausage and Peppers",
+    "description": "Caramelized peppers and onions with browned sausages.",
+    "minutes": 35,
+    "servings": 4,
+    "ingredients": [
+      {"name": "sausage", "quantity": 6},
+      {"name": "bell pepper", "quantity": 3, "note": "sliced"},
+      {"name": "onion", "quantity": 2, "note": "sliced"},
+      {"name": "garlic", "quantity": 3, "unit": "clove", "note": "sliced"},
+      {"name": "olive oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "oregano", "quantity": 1, "unit": "tsp"},
+      {"name": "vinegar", "quantity": 1, "unit": "tbsp"},
+      {"name": "salt"},
+      {"name": "bread", "note": "to serve", "optional": true}
+    ],
+    "steps": [
+      "Brown the sausages in half the oil over medium heat for 10 minutes. Set aside.",
+      "Cook the peppers and onions in the remaining oil with a pinch of salt until soft and sweet, about 12 minutes. Add the garlic and oregano for 1 minute.",
+      "Return the sausages with a splash of water, cover, and cook for 8 minutes until cooked through.",
+      "Stir in the vinegar and serve with bread."
+    ]
+  },
+  {
+    "id": "crispy-tofu-rice-bowl",
+    "title": "Crispy Tofu Rice Bowl",
+    "description": "Golden tofu, rice and vegetables with a sweet soy glaze.",
+    "minutes": 35,
+    "servings": 2,
+    "ingredients": [
+      {"name": "tofu", "quantity": 400, "unit": "g", "note": "pressed and cubed"},
+      {"name": "rice", "quantity": 150, "unit": "g"},
+      {"name": "cornstarch", "quantity": 3, "unit": "tbsp"},
+      {"name": "vegetable oil", "quantity": 3, "unit": "tbsp"},
+      {"name": "soy sauce", "quantity": 3, "unit": "tbsp"},
+      {"name": "honey", "quantity": 1, "unit": "tbsp"},
+      {"name": "vinegar", "quantity": 1, "unit": "tbsp", "note": "rice"},
+      {"name": "carrot", "quantity": 1, "note": "grated"},
+      {"name": "cucumber", "quantity": 0.5, "note": "sliced"},
+      {"name": "green onion", "quantity": 2, "note": "sliced", "optional": true}
+    ],
+    "steps": [
+      "Cook the rice. Toss the tofu in the cornstarch until coated.",
+      "Fry the tofu in the oil over medium-high heat, turning, until crisp on all sides, about 10 minutes.",
+      "Pour off any excess oil. Add the soy sauce, honey and vinegar and bubble until sticky.",
+      "Serve the tofu over the rice with the carrot, cucumber and green onions."
+    ]
+  },
+  {
+    "id": "spiced-roast-cauliflower",
+    "title": "Spiced Roast Cauliflower",
+    "description": "Charred cauliflower with chickpeas and cool lemon yogurt.",
+    "minutes": 35,
+    "servings": 3,
+    "ingredients": [
+      {"name": "cauliflower", "quantity": 1, "note": "in florets"},
+      {"name": "chickpeas", "quantity": 1, "unit": "can", "note": "drained"},
+      {"name": "olive oil", "quantity": 3, "unit": "tbsp"},
+      {"name": "cumin", "quantity": 2, "unit": "tsp"},
+      {"name": "paprika", "quantity": 1, "unit": "tsp"},
+      {"name": "yogurt", "quantity": 150, "unit": "g"},
+      {"name": "lemon", "quantity": 1},
+      {"name": "salt"},
+      {"name": "cilantro", "quantity": 1, "unit": "handful", "optional": true}
+    ],
+    "steps": [
+      "Heat the oven to 220°C (425°F).",
+      "Toss the cauliflower and chickpeas with the oil, cumin, paprika and salt. Roast for 25 minutes, until charred at the edges.",
+      "Stir half the lemon juice and a pinch of salt into the yogurt.",
+      "Spread the yogurt on a plate and pile the cauliflower on top. Squeeze over the remaining lemon and add the cilantro."
+    ]
+  },
+  {
+    "id": "avocado-toast-with-egg",
+    "title": "Avocado Toast with Egg",
+    "description": "Breakfast for one, or for however many avocados are ripe today.",
+    "minutes": 10,
+    "servings": 1,
+    "ingredients": [
+      {"name": "avocado", "quantity": 1},
+      {"name": "bread", "quantity": 2, "unit": "slice"},
+      {"name": "egg", "quantity": 1},
+      {"name": "lemon", "quantity": 0.5, "note": "juiced"},
+      {"name": "salt"},
+      {"name": "black pepper"},
+      {"name": "chili flakes", "quantity": 1, "unit": "pinch", "optional": true}
+    ],
+    "steps": [
+      "Boil or fry the egg to your liking, and toast the bread.",
+      "Mash the avocado with the lemon juice, salt and pepper.",
+      "Spread on the toast, top with the egg and sprinkle with chili flakes."
+    ]
+  },
+  {
+    "id": "apple-crumble",
+    "title": "Apple Crumble",
+    "description": "Soft cinnamon apples under a crunchy oat topping.",
+    "minutes": 60,
+    "servings": 6,
+    "ingredients": [
+      {"name": "apple", "quantity": 6, "note": "peeled and sliced"},
+      {"name": "flour", "quantity": 120, "unit": "g"},
+      {"name": "oats", "quantity": 80, "unit": "g"},
+      {"name": "brown sugar", "quantity": 120, "unit": "g"},
+      {"name": "butter", "quantity": 110, "unit": "g", "note": "cold, cubed"},
+      {"name": "cinnamon", "quantity": 2, "unit": "tsp"},
+      {"name": "lemon", "quantity": 0.5, "note": "juiced", "optional": true}
+    ],
+    "steps": [
+      "Heat the oven to 180°C (350°F).",
+      "Toss the apples with the lemon juice, half the cinnamon and 2 tbsp of the sugar in a baking dish.",
+      "Rub the butter into the flour until it looks like coarse crumbs. Stir in the oats and the remaining sugar and cinnamon.",
+      "Scatter over the apples and bake for 40 to 45 minutes, until golden and bubbling."
+    ]
+  },
+  {
+    "id": "stuffed-peppers",
+    "title": "Stuffed Peppers",
+    "description": "Peppers baked with rice, beef and a cheesy top.",
+    "minutes": 60,
+    "servings": 4,
+    "ingredients": [
+      {"name": "bell pepper", "quantity": 4, "note": "halved and seeded"},
+      {"name": "ground beef", "quantity": 300, "unit": "g"},
+      {"name": "rice", "quantity": 120, "unit": "g"},
+      {"name": "onion", "quantity": 1, "note": "finely chopped"},
+      {"name": "garlic", "quantity": 2, "unit": "clove", "note": "crushed"},
+      {"name": "canned tomatoes", "quantity": 1, "unit": "can"},
+      {"name": "mozzarella", "quantity": 100, "unit": "g", "note": "torn or grated"},
+      {"name": "olive oil", "quantity": 1, "unit": "tbsp"},
+      {"name": "paprika", "quantity": 1, "unit": "tsp"},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Heat the oven to 190°C (375°F). Cook the rice.",
+      "Soften the onion in the oil, then add the beef and brown it. Stir in the garlic, paprika and tomatoes, and simmer for 10 minutes.",
+      "Mix in the rice and season well. Fill the peppers, place them in a dish with a splash of water and cover with foil.",
+      "Bake for 30 minutes. Uncover, top with the mozzarella and bake for 10 minutes more."
+    ]
+  },
+  {
+    "id": "beef-stew",
+    "title": "Beef Stew",
+    "description": "Low, slow and mostly hands-off.",
+    "minutes": 150,
+    "servings": 6,
+    "ingredients": [
+      {"name": "beef", "quantity": 900, "unit": "g", "note": "stewing, in chunks"},
+      {"name": "potato", "quantity": 600, "unit": "g", "note": "in chunks"},
+      {"name": "carrot", "quantity": 4, "note": "thickly sliced"},
+      {"name": "onion", "quantity": 2, "note": "chopped"},
+      {"name": "garlic", "quantity": 3, "unit": "clove", "note": "crushed"},
+      {"name": "tomato paste", "quantity": 2, "unit": "tbsp"},
+      {"name": "stock", "quantity": 1000, "unit": "ml", "note": "beef"},
+      {"name": "flour", "quantity": 3, "unit": "tbsp"},
+      {"name": "vegetable oil", "quantity": 3, "unit": "tbsp"},
+      {"name": "thyme", "quantity": 1, "unit": "tsp"},
+      {"name": "bay leaf", "quantity": 1, "optional": true},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Toss the beef in the flour with plenty of salt and pepper. Brown it in batches in the oil and set aside.",
+      "Soften the onions in the same pot. Add the garlic and tomato paste for 1 minute.",
+      "Return the beef with the stock, thyme and bay leaf. Cover and simmer gently for 75 minutes.",
+      "Add the potatoes and carrots and cook for 45 minutes more, until everything is tender."
+    ]
+  },
+  {
+    "id": "couscous-with-roast-vegetables",
+    "title": "Couscous with Roast Vegetables",
+    "description": "A colorful tray of vegetables tossed through lemony couscous.",
+    "minutes": 40,
+    "servings": 4,
+    "ingredients": [
+      {"name": "couscous", "quantity": 250, "unit": "g"},
+      {"name": "zucchini", "quantity": 1, "note": "in chunks"},
+      {"name": "bell pepper", "quantity": 1, "note": "in chunks"},
+      {"name": "onion", "quantity": 1, "note": "red, in wedges"},
+      {"name": "stock", "quantity": 250, "unit": "ml", "note": "hot"},
+      {"name": "olive oil", "quantity": 4, "unit": "tbsp"},
+      {"name": "lemon", "quantity": 1},
+      {"name": "cumin", "quantity": 1, "unit": "tsp"},
+      {"name": "salt"},
+      {"name": "feta", "quantity": 100, "unit": "g", "note": "crumbled", "optional": true},
+      {"name": "parsley", "quantity": 1, "unit": "handful", "note": "chopped", "optional": true}
+    ],
+    "steps": [
+      "Heat the oven to 210°C (410°F). Toss the vegetables with half the oil, the cumin and salt, and roast for 25 to 30 minutes.",
+      "Pour the hot stock over the couscous, cover, and leave for 5 minutes. Fluff with a fork.",
+      "Dress the couscous with the lemon juice and remaining oil. Fold in the vegetables, feta and parsley."
+    ]
+  },
+  {
+    "id": "baked-sweet-potatoes-with-black-beans",
+    "title": "Baked Sweet Potatoes with Black Beans",
+    "description": "Fluffy sweet potatoes loaded with spiced beans and sour cream.",
+    "minutes": 55,
+    "servings": 2,
+    "ingredients": [
+      {"name": "sweet potato", "quantity": 2, "note": "large"},
+      {"name": "black beans", "quantity": 1, "unit": "can", "note": "drained"},
+      {"name": "cumin", "quantity": 1, "unit": "tsp"},
+      {"name": "paprika", "quantity": 1, "unit": "tsp"},
+      {"name": "olive oil", "quantity": 1, "unit": "tbsp"},
+      {"name": "lime", "quantity": 1},
+      {"name": "salt"},
+      {"name": "sour cream", "quantity": 4, "unit": "tbsp"},
+      {"name": "green onion", "quantity": 1, "note": "sliced", "optional": true}
+    ],
+    "steps": [
+      "Heat the oven to 200°C (400°F). Prick the sweet potatoes and bake for 45 to 50 minutes, until very soft.",
+      "Warm the beans in the oil with the cumin, paprika, a pinch of salt and a splash of water. Finish with a squeeze of lime.",
+      "Split the potatoes, spoon in the beans and top with the sour cream and green onion."
+    ]
+  },
+  {
+    "id": "garlicky-white-beans-and-kale",
+    "title": "Garlicky White Beans and Kale",
+    "description": "A bowl of brothy beans and greens for toast-dipping.",
+    "minutes": 20,
+    "servings": 2,
+    "ingredients": [
+      {"name": "white beans", "quantity": 2, "unit": "can", "note": "drained"},
+      {"name": "kale", "quantity": 200, "unit": "g", "note": "stems removed, chopped"},
+      {"name": "garlic", "quantity": 4, "unit": "clove", "note": "sliced"},
+      {"name": "olive oil", "quantity": 3, "unit": "tbsp"},
+      {"name": "stock", "quantity": 300, "unit": "ml"},
+      {"name": "chili flakes", "quantity": 0.5, "unit": "tsp", "optional": true},
+      {"name": "lemon", "quantity": 0.5, "note": "juiced"},
+      {"name": "salt"},
+      {"name": "parmesan", "note": "grated", "optional": true},
+      {"name": "bread", "note": "toasted, to serve", "optional": true}
+    ],
+    "steps": [
+      "Warm the garlic and chili flakes in the oil until the garlic starts to color.",
+      "Add the kale and a pinch of salt and stir until wilted.",
+      "Add the beans and stock. Simmer for 8 minutes, crushing a few beans to thicken the broth.",
+      "Finish with the lemon juice and serve with parmesan and toast."
+    ]
+  },
+  {
+    "id": "crispy-breaded-fish",
+    "title": "Crispy Breaded Fish",
+    "description": "Oven-baked fish with a crunchy crumb.",
+    "minutes": 25,
+    "servings": 3,
+    "ingredients": [
+      {"name": "white fish", "quantity": 500, "unit": "g", "note": "fillets"},
+      {"name": "breadcrumbs", "quantity": 100, "unit": "g"},
+      {"name": "egg", "quantity": 1, "note": "beaten"},
+      {"name": "flour", "quantity": 3, "unit": "tbsp"},
+      {"name": "paprika", "quantity": 1, "unit": "tsp"},
+      {"name": "olive oil", "quantity": 2, "unit": "tbsp"},
+      {"name": "lemon", "quantity": 1, "note": "in wedges"},
+      {"name": "salt"},
+      {"name": "black pepper"}
+    ],
+    "steps": [
+      "Heat the oven to 220°C (425°F) and oil a baking tray.",
+      "Mix the breadcrumbs with the paprika, remaining oil, salt and pepper.",
+      "Coat the fish in the flour, then the egg, then the breadcrumbs.",
+      "Bake for 12 to 15 minutes, until golden and flaky. Serve with the lemon."
+    ]
+  }
+]
