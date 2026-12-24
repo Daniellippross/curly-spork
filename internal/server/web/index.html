@@ -17,7 +17,24 @@
       <a href="#recipes">Recipes</a>
       <a href="#shopping">Shopping <span id="shopping-count" class="count" hidden></span></a>
     </nav>
+    <div class="account"><span id="who" class="small muted"></span><button id="log-out" class="link small">Log out</button></div>
   </header>
+
+  <section id="welcome" aria-labelledby="welcome-title">
+    <h2 id="welcome-title">Log in</h2>
+    <p id="welcome-intro" class="muted">Keep track of what is in your kitchen and find something to cook with it.</p>
+    <form id="login-form">
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="username" autocapitalize="none" maxlength="254" required>
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" maxlength="200" aria-describedby="password-help" required>
+      <p id="password-help" class="small muted" hidden>At least 10 characters. A few random words work well. There is no way to reset it yet, so keep it somewhere safe.</p>
+      <label class="check"><input id="show-password" type="checkbox"> Show password</label>
+      <p id="login-error" class="error" role="alert"></p>
+      <button class="primary">Log in</button>
+    </form>
+    <p class="small"><span id="switch-question">New here?</span> <button id="switch-form" class="link strong">Create an account</button></p>
+  </section>
 
   <main>
     <section id="pantry" aria-labelledby="pantry-title">
@@ -36,6 +53,7 @@
     <section id="recipes" aria-labelledby="recipes-title">
       <div class="heading">
         <h2 id="recipes-title" tabindex="-1">Recipes</h2>
+        <button id="new-recipe" class="primary">New recipe</button>
         <fieldset class="switch">
           <legend class="hidden">Which recipes to show</legend>
           <label><input type="radio" name="show" value="suggestions" checked><span>Suggested</span></label>
@@ -52,6 +70,35 @@
       <div id="shopping-items"></div>
     </section>
   </main>
+
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="recipe-form" novalidate>
+      <div class="body">
+        <h2 id="editor-title">New recipe</h2>
+        <label for="title">Title</label>
+        <input id="title" maxlength="120" autocomplete="off">
+        <div class="pair">
+          <div><label for="minutes">Minutes <span class="muted">(optional)</span></label>
+            <input id="minutes" type="number" min="0" max="10080" inputmode="numeric"></div>
+          <div><label for="servings">Serves <span class="muted">(optional)</span></label>
+            <input id="servings" type="number" min="0" max="1000" inputmode="numeric"></div>
+        </div>
+        <label for="description">Description <span class="muted">(optional)</span></label>
+        <input id="description" maxlength="1000" autocomplete="off">
+        <label for="ingredients">Ingredients</label>
+        <p id="ingredients-help" class="small muted">One per line. Put details after a comma, and “optional” on anything you can do without.</p>
+        <textarea id="ingredients" rows="8" aria-describedby="ingredients-help" autocapitalize="none" placeholder="200 g spaghetti&#10;2 cloves garlic, crushed&#10;salt&#10;parsley (optional)"></textarea>
+        <label for="steps">Method <span class="muted">(optional)</span></label>
+        <p id="steps-help" class="small muted">One step per line.</p>
+        <textarea id="steps" rows="8" aria-describedby="steps-help"></textarea>
+      </div>
+      <div class="actions">
+        <p id="recipe-error" class="error" role="alert"></p>
+        <button type="button" id="cancel-recipe" class="secondary">Cancel</button>
+        <button class="primary">Save recipe</button>
+      </div>
+    </form>
+  </dialog>
 
   <dialog id="recipe" aria-labelledby="recipe-title"><div id="recipe-content"></div></dialog>
   <div id="toast" role="status"></div>
