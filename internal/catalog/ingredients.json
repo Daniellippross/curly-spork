@@ -1,0 +1,146 @@
+[
+  {
+    "category": "Fruit & vegetables",
+    "ingredients": [
+      {"name": "apple", "aliases": ["granny smith apple"]},
+      {"name": "avocado"},
+      {"name": "banana"},
+      {"name": "basil", "aliases": ["fresh basil", "basil leaves"]},
+      {"name": "bell pepper", "aliases": ["red pepper", "green pepper", "yellow pepper", "red bell pepper", "green bell pepper", "yellow bell pepper", "capsicum", "sweet pepper"]},
+      {"name": "broccoli"},
+      {"name": "cabbage", "aliases": ["green cabbage", "white cabbage", "red cabbage"]},
+      {"name": "carrot"},
+      {"name": "cauliflower"},
+      {"name": "celery", "aliases": ["celery stalk", "celery stick"]},
+      {"name": "chili pepper", "aliases": ["jalapeno", "jalapeno pepper", "serrano pepper", "fresh chili", "red chili", "green chili", "chile pepper", "chilies"]},
+      {"name": "cilantro", "aliases": ["fresh cilantro", "coriander leaves", "fresh coriander"]},
+      {"name": "cucumber"},
+      {"name": "garlic", "aliases": ["garlic clove", "clove of garlic"]},
+      {"name": "ginger", "aliases": ["fresh ginger", "ginger root"]},
+      {"name": "green onion", "aliases": ["scallion", "spring onion"]},
+      {"name": "kale"},
+      {"name": "leek"},
+      {"name": "lemon", "aliases": ["lemon juice"]},
+      {"name": "lettuce", "aliases": ["romaine", "romaine lettuce", "iceberg lettuce"]},
+      {"name": "lime", "aliases": ["lime juice"]},
+      {"name": "mushroom", "aliases": ["button mushroom", "cremini mushroom", "chestnut mushroom", "portobello mushroom"]},
+      {"name": "onion", "aliases": ["yellow onion", "white onion", "brown onion", "red onion"]},
+      {"name": "parsley", "aliases": ["fresh parsley", "flat leaf parsley", "italian parsley"]},
+      {"name": "peas", "aliases": ["frozen peas", "green peas"]},
+      {"name": "potato", "aliases": ["russet potato", "yukon gold potato", "baby potato", "new potato"]},
+      {"name": "spinach", "aliases": ["baby spinach", "frozen spinach"]},
+      {"name": "sweet potato"},
+      {"name": "tomato", "aliases": ["cherry tomato", "roma tomato", "plum tomato", "grape tomato"]},
+      {"name": "zucchini", "aliases": ["courgette"]}
+    ]
+  },
+  {
+    "category": "Dairy & eggs",
+    "ingredients": [
+      {"name": "butter", "aliases": ["unsalted butter", "salted butter"]},
+      {"name": "cheddar", "aliases": ["cheddar cheese", "grated cheddar"]},
+      {"name": "egg", "aliases": ["large egg"]},
+      {"name": "feta", "aliases": ["feta cheese"]},
+      {"name": "heavy cream", "aliases": ["double cream", "whipping cream", "cream"]},
+      {"name": "milk", "aliases": ["whole milk", "skim milk", "semi skimmed milk"]},
+      {"name": "mozzarella", "aliases": ["mozzarella cheese", "fresh mozzarella"]},
+      {"name": "parmesan", "aliases": ["parmesan cheese", "grated parmesan", "parmigiano reggiano"]},
+      {"name": "sour cream"},
+      {"name": "yogurt", "aliases": ["greek yogurt", "plain yogurt", "natural yogurt"]}
+    ]
+  },
+  {
+    "category": "Meat, fish & tofu",
+    "ingredients": [
+      {"name": "bacon", "aliases": ["pancetta", "streaky bacon", "smoked bacon"]},
+      {"name": "beef", "aliases": ["stewing beef", "beef chuck", "steak", "sirloin", "flank steak"]},
+      {"name": "chicken", "aliases": ["chicken breast", "chicken thigh", "chicken drumstick", "chicken leg"]},
+      {"name": "ground beef", "aliases": ["minced beef", "beef mince", "hamburger meat"]},
+      {"name": "salmon", "aliases": ["salmon fillet"]},
+      {"name": "sausage", "aliases": ["italian sausage", "pork sausage"]},
+      {"name": "shrimp", "aliases": ["prawn"]},
+      {"name": "tofu", "aliases": ["firm tofu", "extra firm tofu"]},
+      {"name": "white fish", "aliases": ["cod", "cod fillet", "haddock", "tilapia", "pollock"]}
+    ]
+  },
+  {
+    "category": "Pasta, grains & bread",
+    "ingredients": [
+      {"name": "arborio rice", "aliases": ["risotto rice"]},
+      {"name": "bread", "aliases": ["sourdough", "sourdough bread", "white bread", "whole wheat bread", "sandwich bread"]},
+      {"name": "breadcrumbs", "aliases": ["panko", "panko breadcrumbs"]},
+      {"name": "couscous"},
+      {"name": "noodles", "aliases": ["egg noodles", "ramen noodles", "rice noodles", "udon noodles"]},
+      {"name": "oats", "aliases": ["rolled oats", "porridge oats", "oatmeal"]},
+      {"name": "pasta", "aliases": ["spaghetti", "penne", "fusilli", "macaroni", "linguine", "rigatoni", "farfalle", "tagliatelle"]},
+      {"name": "rice", "aliases": ["white rice", "brown rice", "basmati rice", "jasmine rice", "long grain rice"]},
+      {"name": "tortilla", "aliases": ["flour tortilla", "corn tortilla", "wrap"]}
+    ]
+  },
+  {
+    "category": "Cans & jars",
+    "ingredients": [
+      {"name": "black beans", "aliases": ["canned black beans", "black turtle beans"]},
+      {"name": "canned tomatoes", "aliases": ["tinned tomatoes", "chopped tomatoes", "diced tomatoes", "crushed tomatoes", "canned diced tomatoes"]},
+      {"name": "canned tuna", "aliases": ["tuna", "tinned tuna"]},
+      {"name": "chickpeas", "aliases": ["garbanzo beans", "canned chickpeas", "tinned chickpeas"]},
+      {"name": "coconut milk", "aliases": ["canned coconut milk"]},
+      {"name": "corn", "aliases": ["sweetcorn", "canned corn", "frozen corn"]},
+      {"name": "kidney beans", "aliases": ["red kidney beans", "canned kidney beans"]},
+      {"name": "lentils", "aliases": ["red lentils", "green lentils", "brown lentils"]},
+      {"name": "olives", "aliases": ["black olives", "green olives", "kalamata olives"]},
+      {"name": "peanut butter"},
+      {"name": "stock", "aliases": ["broth", "chicken stock", "chicken broth", "vegetable stock", "vegetable broth", "beef stock", "beef broth", "stock cube", "bouillon"]},
+      {"name": "tomato paste", "aliases": ["tomato concentrate"]},
+      {"name": "white beans", "aliases": ["cannellini beans", "navy beans", "butter beans", "great northern beans"]}
+    ]
+  },
+  {
+    "category": "Oils, sauces & condiments",
+    "ingredients": [
+      {"name": "curry paste", "aliases": ["red curry paste", "thai red curry paste", "green curry paste"]},
+      {"name": "honey"},
+      {"name": "hot sauce", "aliases": ["sriracha"]},
+      {"name": "mayonnaise", "aliases": ["mayo"]},
+      {"name": "mustard", "aliases": ["dijon mustard", "whole grain mustard", "yellow mustard"]},
+      {"name": "olive oil", "aliases": ["extra virgin olive oil"]},
+      {"name": "sesame oil", "aliases": ["toasted sesame oil"]},
+      {"name": "soy sauce", "aliases": ["tamari", "light soy sauce"]},
+      {"name": "vegetable oil", "aliases": ["canola oil", "sunflower oil", "rapeseed oil", "neutral oil", "cooking oil"]},
+      {"name": "vinegar", "aliases": ["white vinegar", "white wine vinegar", "red wine vinegar", "rice vinegar", "cider vinegar", "apple cider vinegar"]},
+      {"name": "worcestershire sauce"}
+    ]
+  },
+  {
+    "category": "Herbs & spices",
+    "ingredients": [
+      {"name": "bay leaf", "aliases": ["bay"]},
+      {"name": "black pepper", "aliases": ["pepper", "ground black pepper", "ground pepper", "peppercorn"]},
+      {"name": "chili flakes", "aliases": ["red pepper flakes", "crushed red pepper", "chile flakes"]},
+      {"name": "chili powder"},
+      {"name": "cinnamon", "aliases": ["ground cinnamon"]},
+      {"name": "cumin", "aliases": ["ground cumin", "cumin seeds"]},
+      {"name": "curry powder"},
+      {"name": "garam masala"},
+      {"name": "oregano", "aliases": ["dried oregano"]},
+      {"name": "paprika", "aliases": ["smoked paprika", "sweet paprika"]},
+      {"name": "rosemary", "aliases": ["fresh rosemary", "dried rosemary"]},
+      {"name": "salt", "aliases": ["sea salt", "kosher salt", "table salt"]},
+      {"name": "thyme", "aliases": ["fresh thyme", "dried thyme"]},
+      {"name": "turmeric", "aliases": ["ground turmeric"]}
+    ]
+  },
+  {
+    "category": "Baking",
+    "ingredients": [
+      {"name": "baking powder"},
+      {"name": "baking soda", "aliases": ["bicarbonate of soda", "bicarb"]},
+      {"name": "brown sugar", "aliases": ["light brown sugar", "dark brown sugar"]},
+      {"name": "cornstarch", "aliases": ["cornflour", "corn starch"]},
+      {"name": "flour", "aliases": ["all-purpose flour", "plain flour", "white flour"]},
+      {"name": "sugar", "aliases": ["white sugar", "granulated sugar", "caster sugar"]},
+      {"name": "vanilla extract", "aliases": ["vanilla", "vanilla essence"]},
+      {"name": "walnuts", "aliases": ["walnut halves"]}
+    ]
+  }
+]

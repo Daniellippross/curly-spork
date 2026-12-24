@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Curly Spork</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="icon.svg" alt="" width="32" height="32"><h1>Curly Spork</h1></div>
+    <nav aria-label="Main">
+      <a href="#pantry" class="pantry-link">Pantry</a>
+      <a href="#recipes">Recipes</a>
+      <a href="#shopping">Shopping <span id="shopping-count" class="count" hidden></span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="pantry" aria-labelledby="pantry-title">
+      <h2 id="pantry-title" tabindex="-1">Your pantry</h2>
+      <form id="add-form">
+        <label for="add">What do you have?</label>
+        <div class="field">
+          <input id="add" list="known" placeholder="eggs, rice, onions" autocomplete="off" autocapitalize="none" enterkeyhint="done" required>
+          <button class="primary">Add</button>
+        </div>
+        <datalist id="known"></datalist>
+      </form>
+      <div id="pantry-items"></div>
+    </section>
+
+    <section id="recipes" aria-labelledby="recipes-title">
+      <div class="heading">
+        <h2 id="recipes-title" tabindex="-1">Recipes</h2>
+        <fieldset class="switch">
+          <legend class="hidden">Which recipes to show</legend>
+          <label><input type="radio" name="show" value="suggestions" checked><span>Suggested</span></label>
+          <label><input type="radio" name="show" value="recipes"><span>All</span></label>
+        </fieldset>
+        <label class="search"><span class="hidden">Search recipes</span>
+          <input id="search" type="search" placeholder="Search recipes or ingredients"></label>
+      </div>
+      <div id="recipe-items"></div>
+    </section>
+
+    <section id="shopping" aria-labelledby="shopping-title">
+      <h2 id="shopping-title" tabindex="-1">Shopping list</h2>
+      <div id="shopping-items"></div>
+    </section>
+  </main>
+
+  <dialog id="recipe" aria-labelledby="recipe-title"><div id="recipe-content"></div></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
